@@ -51,9 +51,9 @@
       "chartObservedAt": "2026-11-30T04:02:00Z",
       "sourceCrawl": "today",
       "categoryQuality": {
-        "status": "partial",
-        "verified": 23,
-        "unavailable": 2,
+        "status": "complete",
+        "verified": 25,
+        "unavailable": 0,
         "historical": 19
       },
       "descriptionQuality": {
@@ -80,9 +80,9 @@
       "chartObservedAt": "2026-11-30T04:02:00Z",
       "sourceCrawl": "today",
       "categoryQuality": {
-        "status": "partial",
-        "verified": 22,
-        "unavailable": 3,
+        "status": "complete",
+        "verified": 25,
+        "unavailable": 0,
         "historical": 19
       },
       "descriptionQuality": {
@@ -109,9 +109,9 @@
       "chartObservedAt": "2026-11-30T04:02:00Z",
       "sourceCrawl": "today",
       "categoryQuality": {
-        "status": "partial",
-        "verified": 21,
-        "unavailable": 4,
+        "status": "complete",
+        "verified": 25,
+        "unavailable": 0,
         "historical": 18
       },
       "descriptionQuality": {
@@ -138,9 +138,9 @@
       "chartObservedAt": "2026-11-30T04:02:00Z",
       "sourceCrawl": "yesterday",
       "categoryQuality": {
-        "status": "partial",
-        "verified": 20,
-        "unavailable": 5,
+        "status": "complete",
+        "verified": 25,
+        "unavailable": 0,
         "historical": 17
       },
       "descriptionQuality": {
@@ -167,9 +167,9 @@
       "chartObservedAt": "2026-11-30T04:02:00Z",
       "sourceCrawl": "today",
       "categoryQuality": {
-        "status": "partial",
-        "verified": 24,
-        "unavailable": 1,
+        "status": "complete",
+        "verified": 25,
+        "unavailable": 0,
         "historical": 24
       },
       "descriptionQuality": {
@@ -196,9 +196,9 @@
       "chartObservedAt": "2026-11-30T04:02:00Z",
       "sourceCrawl": "today",
       "categoryQuality": {
-        "status": "partial",
-        "verified": 21,
-        "unavailable": 4,
+        "status": "complete",
+        "verified": 25,
+        "unavailable": 0,
         "historical": 19
       },
       "descriptionQuality": {
@@ -502,7 +502,7 @@
       "rankSource": "https://apps.apple.com/kr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "reentry"
     },
     {
       "store": "apple",
@@ -580,7 +580,7 @@
       "rankSource": "https://apps.apple.com/kr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -710,7 +710,7 @@
       "rankSource": "https://apps.apple.com/kr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "reentry"
     },
     {
       "store": "apple",
@@ -736,7 +736,7 @@
       "rankSource": "https://apps.apple.com/kr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -1334,7 +1334,7 @@
       "rankSource": "https://apps.apple.com/us/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -1370,12 +1370,12 @@
       "title": "Best Buy: Tech Deals & Savings",
       "originalTitle": "Best Buy: Tech Deals & Savings",
       "translatedTitle": null,
-      "category": "미확인",
-      "categoryId": null,
-      "categoryStatus": "unavailable",
-      "categorySource": null,
-      "categoryCheckedAt": null,
-      "categoryReason": "Official category not confirmed in this run.",
+      "category": "쇼핑",
+      "categoryId": "6024",
+      "categoryStatus": "verified",
+      "categorySource": "https://apps.apple.com/us/app/id314855255",
+      "categoryCheckedAt": "2026-11-30T04:02:00Z",
+      "categoryReason": null,
       "description": "전자제품 쇼핑",
       "descriptionStatus": "verified",
       "descriptionSource": "https://apps.apple.com/us/iphone/charts/36",
@@ -1386,7 +1386,7 @@
       "rankSource": "https://apps.apple.com/us/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -1438,7 +1438,7 @@
       "rankSource": "https://apps.apple.com/us/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "reentry"
     },
     {
       "store": "apple",
@@ -1500,12 +1500,12 @@
       "title": "Instagram",
       "originalTitle": "Instagram",
       "translatedTitle": null,
-      "category": "미확인",
-      "categoryId": null,
-      "categoryStatus": "unavailable",
-      "categorySource": null,
-      "categoryCheckedAt": null,
-      "categoryReason": "Official category not confirmed in this run.",
+      "category": "사진·비디오",
+      "categoryId": "6008",
+      "categoryStatus": "verified",
+      "categorySource": "https://apps.apple.com/us/app/id389801252",
+      "categoryCheckedAt": "2026-11-30T04:02:00Z",
+      "categoryReason": null,
       "description": "사진·영상 및 친구 소통",
       "descriptionStatus": "verified",
       "descriptionSource": "https://apps.apple.com/us/iphone/charts/36",
@@ -1516,7 +1516,7 @@
       "rankSource": "https://apps.apple.com/us/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "reentry"
     },
     {
       "store": "apple",
@@ -1776,7 +1776,7 @@
       "rankSource": "https://apps.apple.com/jp/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -1828,7 +1828,7 @@
       "rankSource": "https://apps.apple.com/jp/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -1854,7 +1854,7 @@
       "rankSource": "https://apps.apple.com/jp/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -2020,12 +2020,12 @@
       "title": "PayPay",
       "originalTitle": "PayPay",
       "translatedTitle": null,
-      "category": "미확인",
-      "categoryId": null,
-      "categoryStatus": "unavailable",
-      "categorySource": null,
-      "categoryCheckedAt": null,
-      "categoryReason": "Official category not confirmed in this run.",
+      "category": "금융",
+      "categoryId": "6015",
+      "categoryStatus": "verified",
+      "categorySource": "https://apps.apple.com/jp/app/id1435783608",
+      "categoryCheckedAt": "2026-11-30T04:02:00Z",
+      "categoryReason": null,
       "description": "모바일 결제",
       "descriptionStatus": "verified",
       "descriptionSource": "https://apps.apple.com/jp/iphone/charts/36",
@@ -2036,7 +2036,7 @@
       "rankSource": "https://apps.apple.com/jp/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "reentry"
     },
     {
       "store": "apple",
@@ -2046,12 +2046,12 @@
       "title": "JRA公式｜競馬・競馬アプリ・競馬予想",
       "originalTitle": "JRA公式｜競馬・競馬アプリ・競馬予想",
       "translatedTitle": null,
-      "category": "미확인",
-      "categoryId": null,
-      "categoryStatus": "unavailable",
-      "categorySource": null,
-      "categoryCheckedAt": null,
-      "categoryReason": "Official category not confirmed in this run.",
+      "category": "스포츠",
+      "categoryId": "6004",
+      "categoryStatus": "verified",
+      "categorySource": "https://apps.apple.com/jp/app/id6450705058",
+      "categoryCheckedAt": "2026-11-30T04:02:00Z",
+      "categoryReason": null,
       "description": "경마 정보 및 중계",
       "descriptionStatus": "verified",
       "descriptionSource": "https://apps.apple.com/jp/iphone/charts/36",
@@ -2062,7 +2062,7 @@
       "rankSource": "https://apps.apple.com/jp/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -2150,12 +2150,12 @@
       "title": "My UQ mobile",
       "originalTitle": "My UQ mobile",
       "translatedTitle": null,
-      "category": "미확인",
-      "categoryId": null,
-      "categoryStatus": "unavailable",
-      "categorySource": null,
-      "categoryCheckedAt": null,
-      "categoryReason": "Official category not confirmed in this run.",
+      "category": "유틸리티",
+      "categoryId": "6002",
+      "categoryStatus": "verified",
+      "categorySource": "https://apps.apple.com/jp/app/id1117312593",
+      "categoryCheckedAt": "2026-11-30T04:02:00Z",
+      "categoryReason": null,
       "description": "통신 데이터 및 요금 관리",
       "descriptionStatus": "verified",
       "descriptionSource": "https://apps.apple.com/jp/iphone/charts/36",
@@ -2166,7 +2166,7 @@
       "rankSource": "https://apps.apple.com/jp/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -2410,12 +2410,12 @@
       "title": "抖音",
       "originalTitle": "抖音",
       "translatedTitle": null,
-      "category": "미확인",
-      "categoryId": null,
-      "categoryStatus": "unavailable",
-      "categorySource": null,
-      "categoryCheckedAt": null,
-      "categoryReason": "Official category not confirmed in this run.",
+      "category": "엔터테인먼트",
+      "categoryId": "6016",
+      "categoryStatus": "verified",
+      "categorySource": "https://apps.apple.com/cn/app/id1142110895",
+      "categoryCheckedAt": "2026-11-30T04:02:00Z",
+      "categoryReason": null,
       "description": "짧은 영상 공유",
       "descriptionStatus": "verified",
       "descriptionSource": "https://apps.apple.com/cn/iphone/charts/36",
@@ -2426,7 +2426,7 @@
       "rankSource": "https://apps.apple.com/cn/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -2556,7 +2556,7 @@
       "rankSource": "https://apps.apple.com/cn/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "reentry"
     },
     {
       "store": "apple",
@@ -2608,7 +2608,7 @@
       "rankSource": "https://apps.apple.com/cn/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -2618,12 +2618,12 @@
       "title": "醒图 - 全能修图神器",
       "originalTitle": "醒图 - 全能修图神器",
       "translatedTitle": null,
-      "category": "미확인",
-      "categoryId": null,
-      "categoryStatus": "unavailable",
-      "categorySource": null,
-      "categoryCheckedAt": null,
-      "categoryReason": "Official category not confirmed in this run.",
+      "category": "사진·비디오",
+      "categoryId": "6008",
+      "categoryStatus": "verified",
+      "categorySource": "https://apps.apple.com/cn/app/id1500526240",
+      "categoryCheckedAt": "2026-11-30T04:02:00Z",
+      "categoryReason": null,
       "description": "사진 편집",
       "descriptionStatus": "verified",
       "descriptionSource": "https://apps.apple.com/cn/iphone/charts/36",
@@ -2634,7 +2634,7 @@
       "rankSource": "https://apps.apple.com/cn/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "reentry"
     },
     {
       "store": "apple",
@@ -2686,7 +2686,7 @@
       "rankSource": "https://apps.apple.com/cn/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -2774,12 +2774,12 @@
       "title": "多闪",
       "originalTitle": "多闪",
       "translatedTitle": null,
-      "category": "미확인",
-      "categoryId": null,
-      "categoryStatus": "unavailable",
-      "categorySource": null,
-      "categoryCheckedAt": null,
-      "categoryReason": "Official category not confirmed in this run.",
+      "category": "소셜",
+      "categoryId": "6005",
+      "categoryStatus": "verified",
+      "categorySource": "https://apps.apple.com/cn/app/id1435602536",
+      "categoryCheckedAt": "2026-11-30T04:02:00Z",
+      "categoryReason": null,
       "description": "친구와 채팅",
       "descriptionStatus": "verified",
       "descriptionSource": "https://apps.apple.com/cn/iphone/charts/36",
@@ -2790,7 +2790,7 @@
       "rankSource": "https://apps.apple.com/cn/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "reentry"
     },
     {
       "store": "apple",
@@ -2800,12 +2800,12 @@
       "title": "小红书 - 你的生活兴趣社区",
       "originalTitle": "小红书 - 你的生活兴趣社区",
       "translatedTitle": null,
-      "category": "미확인",
-      "categoryId": null,
-      "categoryStatus": "unavailable",
-      "categorySource": null,
-      "categoryCheckedAt": null,
-      "categoryReason": "Official category not confirmed in this run.",
+      "category": "소셜",
+      "categoryId": "6005",
+      "categoryStatus": "verified",
+      "categorySource": "https://apps.apple.com/cn/app/id741292507",
+      "categoryCheckedAt": "2026-11-30T04:02:00Z",
+      "categoryReason": null,
       "description": "생활 취향 커뮤니티",
       "descriptionStatus": "verified",
       "descriptionSource": "https://apps.apple.com/cn/iphone/charts/36",
@@ -2816,7 +2816,7 @@
       "rankSource": "https://apps.apple.com/cn/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -3024,7 +3024,7 @@
       "rankSource": "https://apps.apple.com/fr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "reentry"
     },
     {
       "store": "apple",
@@ -3060,12 +3060,12 @@
       "title": "Boulanger - Achat & Bons Plans",
       "originalTitle": "Boulanger - Achat & Bons Plans",
       "translatedTitle": null,
-      "category": "미확인",
-      "categoryId": null,
-      "categoryStatus": "unavailable",
-      "categorySource": null,
-      "categoryCheckedAt": null,
-      "categoryReason": "Official category not confirmed in this run.",
+      "category": "쇼핑",
+      "categoryId": "6024",
+      "categoryStatus": "verified",
+      "categorySource": "https://apps.apple.com/fr/app/id401920975",
+      "categoryCheckedAt": "2026-11-30T04:02:00Z",
+      "categoryReason": null,
       "description": "전자제품 쇼핑",
       "descriptionStatus": "verified",
       "descriptionSource": "https://apps.apple.com/fr/iphone/charts/36",
@@ -3076,7 +3076,7 @@
       "rankSource": "https://apps.apple.com/fr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -3086,12 +3086,12 @@
       "title": "Wero",
       "originalTitle": "Wero",
       "translatedTitle": null,
-      "category": "미확인",
-      "categoryId": null,
-      "categoryStatus": "unavailable",
-      "categorySource": null,
-      "categoryCheckedAt": null,
-      "categoryReason": "Official category not confirmed in this run.",
+      "category": "금융",
+      "categoryId": "6015",
+      "categoryStatus": "verified",
+      "categorySource": "https://apps.apple.com/fr/app/id6480469576",
+      "categoryCheckedAt": "2026-11-30T04:02:00Z",
+      "categoryReason": null,
       "description": "송금 및 결제",
       "descriptionStatus": "verified",
       "descriptionSource": "https://apps.apple.com/fr/iphone/charts/36",
@@ -3102,7 +3102,7 @@
       "rankSource": "https://apps.apple.com/fr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "reentry"
     },
     {
       "store": "apple",
@@ -3138,12 +3138,12 @@
       "title": "FNAC - Achat en ligne",
       "originalTitle": "FNAC - Achat en ligne",
       "translatedTitle": null,
-      "category": "미확인",
-      "categoryId": null,
-      "categoryStatus": "unavailable",
-      "categorySource": null,
-      "categoryCheckedAt": null,
-      "categoryReason": "Official category not confirmed in this run.",
+      "category": "쇼핑",
+      "categoryId": "6024",
+      "categoryStatus": "verified",
+      "categorySource": "https://apps.apple.com/fr/app/id377379474",
+      "categoryCheckedAt": "2026-11-30T04:02:00Z",
+      "categoryReason": null,
       "description": "상품 쇼핑 및 할인",
       "descriptionStatus": "verified",
       "descriptionSource": "https://apps.apple.com/fr/iphone/charts/36",
@@ -3154,7 +3154,7 @@
       "rankSource": "https://apps.apple.com/fr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -3258,7 +3258,7 @@
       "rankSource": "https://apps.apple.com/fr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -3320,12 +3320,12 @@
       "title": "SEPHORA - Maquillage, Parfum",
       "originalTitle": "SEPHORA - Maquillage, Parfum",
       "translatedTitle": null,
-      "category": "미확인",
-      "categoryId": null,
-      "categoryStatus": "unavailable",
-      "categorySource": null,
-      "categoryCheckedAt": null,
-      "categoryReason": "Official category not confirmed in this run.",
+      "category": "쇼핑",
+      "categoryId": "6024",
+      "categoryStatus": "verified",
+      "categorySource": "https://apps.apple.com/fr/app/id560058271",
+      "categoryCheckedAt": "2026-11-30T04:02:00Z",
+      "categoryReason": null,
       "description": "화장품 쇼핑",
       "descriptionStatus": "verified",
       "descriptionSource": "https://apps.apple.com/fr/iphone/charts/36",
@@ -3336,7 +3336,7 @@
       "rankSource": "https://apps.apple.com/fr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -3424,12 +3424,12 @@
       "title": "Swile",
       "originalTitle": "Swile",
       "translatedTitle": null,
-      "category": "미확인",
-      "categoryId": null,
-      "categoryStatus": "unavailable",
-      "categorySource": null,
-      "categoryCheckedAt": null,
-      "categoryReason": "Official category not confirmed in this run.",
+      "category": "금융",
+      "categoryId": "6015",
+      "categoryStatus": "verified",
+      "categorySource": "https://apps.apple.com/fr/app/id1190612035",
+      "categoryCheckedAt": "2026-11-30T04:02:00Z",
+      "categoryReason": null,
       "description": "직원 혜택 및 계좌",
       "descriptionStatus": "verified",
       "descriptionSource": "https://apps.apple.com/fr/iphone/charts/36",
@@ -3440,7 +3440,7 @@
       "rankSource": "https://apps.apple.com/fr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -3778,7 +3778,7 @@
       "rankSource": "https://apps.apple.com/au/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "reentry"
     },
     {
       "store": "apple",
@@ -3908,7 +3908,7 @@
       "rankSource": "https://apps.apple.com/au/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -4048,12 +4048,12 @@
       "title": "Kmart Shop Low Prices For Life",
       "originalTitle": "Kmart Shop Low Prices For Life",
       "translatedTitle": null,
-      "category": "미확인",
-      "categoryId": null,
-      "categoryStatus": "unavailable",
-      "categorySource": null,
-      "categoryCheckedAt": null,
-      "categoryReason": "Official category not confirmed in this run.",
+      "category": "쇼핑",
+      "categoryId": "6024",
+      "categoryStatus": "verified",
+      "categorySource": "https://apps.apple.com/au/app/id1611129681",
+      "categoryCheckedAt": "2026-11-30T04:02:00Z",
+      "categoryReason": null,
       "description": "생활용품 쇼핑",
       "descriptionStatus": "verified",
       "descriptionSource": "https://apps.apple.com/au/iphone/charts/36",
@@ -4064,7 +4064,7 @@
       "rankSource": "https://apps.apple.com/au/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -4220,7 +4220,7 @@
       "rankSource": "https://apps.apple.com/de/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -4412,12 +4412,12 @@
       "title": "flaconi: Der Beauty-Onlineshop",
       "originalTitle": "flaconi: Der Beauty-Onlineshop",
       "translatedTitle": null,
-      "category": "미확인",
-      "categoryId": null,
-      "categoryStatus": "unavailable",
-      "categorySource": null,
-      "categoryCheckedAt": null,
-      "categoryReason": "Official category not confirmed in this run.",
+      "category": "쇼핑",
+      "categoryId": "6024",
+      "categoryStatus": "verified",
+      "categorySource": "https://apps.apple.com/de/app/id1476536126",
+      "categoryCheckedAt": "2026-11-30T04:02:00Z",
+      "categoryReason": null,
       "description": "화장품 쇼핑",
       "descriptionStatus": "verified",
       "descriptionSource": "https://apps.apple.com/de/iphone/charts/36",
@@ -4428,7 +4428,7 @@
       "rankSource": "https://apps.apple.com/de/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -4542,12 +4542,12 @@
       "title": "EVENTIM DE: Tickets für Events",
       "originalTitle": "EVENTIM DE: Tickets für Events",
       "translatedTitle": null,
-      "category": "미확인",
-      "categoryId": null,
-      "categoryStatus": "unavailable",
-      "categorySource": null,
-      "categoryCheckedAt": null,
-      "categoryReason": "Official category not confirmed in this run.",
+      "category": "엔터테인먼트",
+      "categoryId": "6016",
+      "categoryStatus": "verified",
+      "categorySource": "https://apps.apple.com/de/app/id408601891",
+      "categoryCheckedAt": "2026-11-30T04:02:00Z",
+      "categoryReason": null,
       "description": "공연 티켓",
       "descriptionStatus": "verified",
       "descriptionSource": "https://apps.apple.com/de/iphone/charts/36",
@@ -4558,7 +4558,7 @@
       "rankSource": "https://apps.apple.com/de/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -4636,7 +4636,7 @@
       "rankSource": "https://apps.apple.com/de/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "reentry"
     },
     {
       "store": "apple",
@@ -4646,12 +4646,12 @@
       "title": "IKEA",
       "originalTitle": "IKEA",
       "translatedTitle": null,
-      "category": "미확인",
-      "categoryId": null,
-      "categoryStatus": "unavailable",
-      "categorySource": null,
-      "categoryCheckedAt": null,
-      "categoryReason": "Official category not confirmed in this run.",
+      "category": "쇼핑",
+      "categoryId": "6024",
+      "categoryStatus": "verified",
+      "categorySource": "https://apps.apple.com/de/app/id1452164827",
+      "categoryCheckedAt": "2026-11-30T04:02:00Z",
+      "categoryReason": null,
       "description": "가구 쇼핑",
       "descriptionStatus": "verified",
       "descriptionSource": "https://apps.apple.com/de/iphone/charts/36",
@@ -4662,7 +4662,7 @@
       "rankSource": "https://apps.apple.com/de/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -4688,7 +4688,7 @@
       "rankSource": "https://apps.apple.com/de/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -4740,7 +4740,7 @@
       "rankSource": "https://apps.apple.com/de/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     },
     {
       "store": "apple",
@@ -4750,12 +4750,12 @@
       "title": "Klarna: Verwalte Geld smarter",
       "originalTitle": "Klarna: Verwalte Geld smarter",
       "translatedTitle": null,
-      "category": "미확인",
-      "categoryId": null,
-      "categoryStatus": "unavailable",
-      "categorySource": null,
-      "categoryCheckedAt": null,
-      "categoryReason": "Official category not confirmed in this run.",
+      "category": "금융",
+      "categoryId": "6015",
+      "categoryStatus": "verified",
+      "categorySource": "https://apps.apple.com/de/app/id1115120118",
+      "categoryCheckedAt": "2026-11-30T04:02:00Z",
+      "categoryReason": null,
       "description": "결제 및 캐시백",
       "descriptionStatus": "verified",
       "descriptionSource": "https://apps.apple.com/de/iphone/charts/36",
@@ -4766,7 +4766,7 @@
       "rankSource": "https://apps.apple.com/de/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "new_in_checked_history"
+      "entryStatus": "new"
     }
   ],
   "categoryComposition": {
@@ -4841,7 +4841,7 @@
       "categories": [
         {
           "category": "쇼핑",
-          "count": 6
+          "count": 7
         },
         {
           "category": "생산성",
@@ -4852,15 +4852,11 @@
           "count": 5
         },
         {
-          "category": "금융",
-          "count": 2
-        },
-        {
-          "category": "미확인",
-          "count": 2
-        },
-        {
           "category": "사진·비디오",
+          "count": 3
+        },
+        {
+          "category": "금융",
           "count": 2
         },
         {
@@ -4903,11 +4899,11 @@
           "count": 4
         },
         {
-          "category": "미확인",
+          "category": "쇼핑",
           "count": 3
         },
         {
-          "category": "쇼핑",
+          "category": "유틸리티",
           "count": 3
         },
         {
@@ -4919,8 +4915,12 @@
           "count": 2
         },
         {
-          "category": "유틸리티",
-          "count": 2
+          "category": "금융",
+          "count": 1
+        },
+        {
+          "category": "스포츠",
+          "count": 1
         }
       ]
     },
@@ -4942,8 +4942,12 @@
           "count": 6
         },
         {
-          "category": "미확인",
+          "category": "소셜",
           "count": 4
+        },
+        {
+          "category": "엔터테인먼트",
+          "count": 3
         },
         {
           "category": "유틸리티",
@@ -4954,15 +4958,11 @@
           "count": 2
         },
         {
+          "category": "사진·비디오",
+          "count": 2
+        },
+        {
           "category": "생산성",
-          "count": 2
-        },
-        {
-          "category": "소셜",
-          "count": 2
-        },
-        {
-          "category": "엔터테인먼트",
           "count": 2
         },
         {
@@ -4971,10 +4971,6 @@
         },
         {
           "category": "내비게이션",
-          "count": 1
-        },
-        {
-          "category": "사진·비디오",
           "count": 1
         },
         {
@@ -4997,16 +4993,16 @@
       "total": 25,
       "categories": [
         {
-          "category": "미확인",
-          "count": 5
-        },
-        {
           "category": "쇼핑",
-          "count": 5
+          "count": 8
         },
         {
           "category": "유틸리티",
           "count": 5
+        },
+        {
+          "category": "금융",
+          "count": 4
         },
         {
           "category": "생산성",
@@ -5014,10 +5010,6 @@
         },
         {
           "category": "건강·피트니스",
-          "count": 2
-        },
-        {
-          "category": "금융",
           "count": 2
         },
         {
@@ -5049,7 +5041,7 @@
       "categories": [
         {
           "category": "쇼핑",
-          "count": 6
+          "count": 7
         },
         {
           "category": "생산성",
@@ -5073,10 +5065,6 @@
         },
         {
           "category": "뉴스",
-          "count": 1
-        },
-        {
-          "category": "미확인",
           "count": 1
         },
         {
@@ -5112,34 +5100,30 @@
       "categories": [
         {
           "category": "쇼핑",
-          "count": 6
+          "count": 8
         },
         {
           "category": "생산성",
           "count": 5
         },
         {
-          "category": "미확인",
-          "count": 4
-        },
-        {
           "category": "유틸리티",
           "count": 3
+        },
+        {
+          "category": "금융",
+          "count": 2
         },
         {
           "category": "사진·비디오",
           "count": 2
         },
         {
-          "category": "금융",
-          "count": 1
+          "category": "엔터테인먼트",
+          "count": 2
         },
         {
           "category": "라이프스타일",
-          "count": 1
-        },
-        {
-          "category": "엔터테인먼트",
           "count": 1
         },
         {
@@ -5159,5 +5143,11 @@
       "total": 0,
       "categories": []
     }
+  },
+  "historyComparison": {
+    "previousDate": "2026-11-23",
+    "earlierSnapshotsChecked": 19,
+    "unavailableHistoryDates": [],
+    "identity": "store/country/appId; prior week exact original-title fallback; new means first appearance in available history"
   }
 }
