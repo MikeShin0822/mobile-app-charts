@@ -199,6 +199,26 @@
         "google": 7
       },
       "officialOnly": true
+    },
+    {
+      "date": "2026-11-30",
+      "file": "data/2026-11-30.json",
+      "label": "2026-11-30 official charts",
+      "coverage": {
+        "apple": 7,
+        "google": 0
+      },
+      "officialOnly": true
+    },
+    {
+      "date": "2026-12-01",
+      "file": "data/2026-12-01.json",
+      "label": "2026-12-01 official charts",
+      "coverage": {
+        "apple": 7,
+        "google": 7
+      },
+      "officialOnly": true
     }
   ]
 }
