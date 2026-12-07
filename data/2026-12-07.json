@@ -14,14 +14,28 @@
   },
   "comparisonDate": "2026-11-30",
   "historyChecked": [
-    "2026-12-01",
-    "2026-11-30",
-    "2026-11-23",
-    "2026-11-16",
-    "2026-11-09",
-    "2026-11-02",
+    "2026-08-11",
+    "2026-08-12",
+    "2026-08-17",
+    "2026-08-24",
+    "2026-08-31",
+    "2026-09-07",
+    "2026-09-14",
+    "2026-09-21",
+    "2026-09-28",
+    "2026-10-05",
+    "2026-10-06",
+    "2026-10-12",
+    "2026-10-19",
+    "2026-10-21",
+    "2026-10-22",
     "2026-10-26",
-    "2026-10-22"
+    "2026-11-02",
+    "2026-11-09",
+    "2026-11-16",
+    "2026-11-23",
+    "2026-11-30",
+    "2026-12-01"
   ],
   "sources": {
     "apple-KR": {
@@ -307,8 +321,8 @@
       "rankSource": "https://apps.apple.com/kr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -577,8 +591,8 @@
       "rankSource": "https://apps.apple.com/kr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -631,8 +645,8 @@
       "rankSource": "https://apps.apple.com/kr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -658,8 +672,8 @@
       "rankSource": "https://apps.apple.com/kr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "reentry",
+      "entryStatusReason": "Previously observed on 2026-09-07; absent on 2026-11-30."
     },
     {
       "store": "apple",
@@ -847,8 +861,8 @@
       "rankSource": "https://apps.apple.com/kr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -982,8 +996,8 @@
       "rankSource": "https://apps.apple.com/us/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -1252,8 +1266,8 @@
       "rankSource": "https://apps.apple.com/us/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -1441,8 +1455,8 @@
       "rankSource": "https://apps.apple.com/us/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -1684,8 +1698,8 @@
       "rankSource": "https://apps.apple.com/jp/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -1792,8 +1806,8 @@
       "rankSource": "https://apps.apple.com/jp/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -1935,9 +1949,9 @@
       "country": "JP",
       "rank": 14,
       "appId": "ios:363590051",
-      "title": "Netflix",
+      "title": "넷플릭스 (Netflix)",
       "originalTitle": "Netflix",
-      "translatedTitle": null,
+      "translatedTitle": "넷플릭스",
       "category": "엔터테인먼트",
       "categoryId": "6016",
       "categoryStatus": "verified",
@@ -1954,8 +1968,8 @@
       "rankSource": "https://apps.apple.com/jp/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "reentry",
+      "entryStatusReason": "Previously observed on 2026-09-28; absent on 2026-11-30."
     },
     {
       "store": "apple",
@@ -2008,8 +2022,8 @@
       "rankSource": "https://apps.apple.com/jp/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -2035,8 +2049,8 @@
       "rankSource": "https://apps.apple.com/jp/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -2151,9 +2165,9 @@
       "country": "JP",
       "rank": 22,
       "appId": "ios:6445905219",
-      "title": "DramaBox（ドラマボックス） -ショートドラマ見放題",
+      "title": "DramaBox（ドラマボックス） -ショートドラマ見放題 (DramaBox（ドラマボックス） -ショートドラマ見放題)",
       "originalTitle": "DramaBox（ドラマボックス） -ショートドラマ見放題",
-      "translatedTitle": null,
+      "translatedTitle": "DramaBox（ドラマボックス） -ショートドラマ見放題",
       "category": "엔터테인먼트",
       "categoryId": "6016",
       "categoryStatus": "verified",
@@ -2170,8 +2184,8 @@
       "rankSource": "https://apps.apple.com/jp/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "reentry",
+      "entryStatusReason": "Previously observed on 2026-09-14; absent on 2026-11-30."
     },
     {
       "store": "apple",
@@ -2224,8 +2238,8 @@
       "rankSource": "https://apps.apple.com/jp/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -2926,8 +2940,8 @@
       "rankSource": "https://apps.apple.com/cn/iphone/charts/36?chart=top-free",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -3007,8 +3021,8 @@
       "rankSource": "https://apps.apple.com/fr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -3115,8 +3129,8 @@
       "rankSource": "https://apps.apple.com/fr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -3196,8 +3210,8 @@
       "rankSource": "https://apps.apple.com/fr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -3250,8 +3264,8 @@
       "rankSource": "https://apps.apple.com/fr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -3304,8 +3318,8 @@
       "rankSource": "https://apps.apple.com/fr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -3331,8 +3345,8 @@
       "rankSource": "https://apps.apple.com/fr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -3358,8 +3372,8 @@
       "rankSource": "https://apps.apple.com/fr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -3466,8 +3480,8 @@
       "rankSource": "https://apps.apple.com/fr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -3493,8 +3507,8 @@
       "rankSource": "https://apps.apple.com/fr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -3520,8 +3534,8 @@
       "rankSource": "https://apps.apple.com/fr/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -3717,9 +3731,9 @@
       "country": "AU",
       "rank": 5,
       "appId": "ios:1636235979",
-      "title": "ReelShort - Stream Drama & TV",
+      "title": "ReelShort - 스트림 드라마 및 TV (ReelShort - Stream Drama & TV)",
       "originalTitle": "ReelShort - Stream Drama & TV",
-      "translatedTitle": null,
+      "translatedTitle": "ReelShort - 스트림 드라마 및 TV",
       "category": "엔터테인먼트",
       "categoryId": "6016",
       "categoryStatus": "verified",
@@ -3736,8 +3750,8 @@
       "rankSource": "https://apps.apple.com/au/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "reentry",
+      "entryStatusReason": "Previously observed on 2026-09-14; absent on 2026-11-30."
     },
     {
       "store": "apple",
@@ -3844,8 +3858,8 @@
       "rankSource": "https://apps.apple.com/au/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -3871,8 +3885,8 @@
       "rankSource": "https://apps.apple.com/au/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -4087,8 +4101,8 @@
       "rankSource": "https://apps.apple.com/au/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -4168,8 +4182,8 @@
       "rankSource": "https://apps.apple.com/au/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -4195,17 +4209,17 @@
       "rankSource": "https://apps.apple.com/au/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
       "country": "AU",
       "rank": 23,
       "appId": "ios:585027354",
-      "title": "Google Maps",
+      "title": "구글 지도 (Google Maps)",
       "originalTitle": "Google Maps",
-      "translatedTitle": null,
+      "translatedTitle": "구글 지도",
       "category": "내비게이션",
       "categoryId": "6010",
       "categoryStatus": "verified",
@@ -4222,8 +4236,8 @@
       "rankSource": "https://apps.apple.com/au/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "reentry",
+      "entryStatusReason": "Previously observed on 2026-09-21; absent on 2026-11-30."
     },
     {
       "store": "apple",
@@ -4276,8 +4290,8 @@
       "rankSource": "https://apps.apple.com/au/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -4384,8 +4398,8 @@
       "rankSource": "https://apps.apple.com/de/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -4465,8 +4479,8 @@
       "rankSource": "https://apps.apple.com/de/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -4519,8 +4533,8 @@
       "rankSource": "https://apps.apple.com/de/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -4681,8 +4695,8 @@
       "rankSource": "https://apps.apple.com/de/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -4870,8 +4884,8 @@
       "rankSource": "https://apps.apple.com/de/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
@@ -4897,17 +4911,17 @@
       "rankSource": "https://apps.apple.com/de/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "new",
+      "entryStatusReason": "Not present in any earlier indexed snapshot (observed history only)."
     },
     {
       "store": "apple",
       "country": "DE",
       "rank": 24,
       "appId": "ios:419724490",
-      "title": "Lieferando.de",
+      "title": "Lieferando.de (Lieferando.de)",
       "originalTitle": "Lieferando.de",
-      "translatedTitle": null,
+      "translatedTitle": "Lieferando.de",
       "category": "음식·음료",
       "categoryId": "6023",
       "categoryStatus": "verified",
@@ -4924,8 +4938,8 @@
       "rankSource": "https://apps.apple.com/de/iphone/charts/36",
       "previousRank": null,
       "rankChange": null,
-      "entryStatus": "unknown",
-      "entryStatusReason": "Not found in checked history; dashboard may resolve earlier entries."
+      "entryStatus": "reentry",
+      "entryStatusReason": "Previously observed on 2026-10-12; absent on 2026-11-30."
     },
     {
       "store": "apple",
@@ -5349,5 +5363,6 @@
       "total": 0,
       "categories": []
     }
-  }
+  },
+  "comparisonNote": "Weekly comparison uses 2026-11-30, exactly seven days earlier. New means no prior observation in indexed snapshots, not a newly launched app. Reentry means absent on weekly baseline but observed before it. 2026-12-01 is an intervening snapshot."
 }
