@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T03:55:58Z",
+  "officialOnly": true,
+  "topN": 25,
+  "titleFormat": {
+    "KR": "기존 표기 유지 / 신규 원문",
+    "US": "기존 표기 유지 / 신규 원문",
+    "JP": "기존 표기 유지 / 신규 원문",
+    "CN": "기존 표기 유지 / 신규 원문",
+    "FR": "기존 표기 유지 / 신규 원문",
+    "AU": "기존 표기 유지 / 신규 원문",
+    "DE": "기존 표기 유지 / 신규 원문"
+  },
+  "comparisonDate": "2026-12-07",
+  "historyChecked": [],
+  "sources": {
+    "apple-KR": {
+      "store": "apple",
+      "country": "KR",
+      "status": "unavailable",
+      "url": "https://apps.apple.com/kr/iphone/charts/36",
+      "requestedLimit": 25,
+      "note": "Current official chart could not be accessed or verified from this execution environment (web access disabled). This is a collection limitation, not evidence of a store outage. No previous ranks or third-party data substituted."
+    },
+    "google-KR": {
+      "store": "google",
+      "country": "KR",
+      "status": "unavailable",
+      "url": "https://play.google.com/store/apps/collection/topselling_free?gl=KR&hl=ko",
+      "requestedLimit": 25,
+      "note": "Current official chart could not be accessed or verified from this execution environment (web access disabled). This is a collection limitation, not evidence of a store outage. No previous ranks or third-party data substituted."
+    },
+    "apple-US": {
+      "store": "apple",
+      "country": "US",
+      "status": "unavailable",
+      "url": "https://apps.apple.com/us/iphone/charts/36",
+      "requestedLimit": 25,
+      "note": "Current official chart could not be accessed or verified from this execution environment (web access disabled). This is a collection limitation, not evidence of a store outage. No previous ranks or third-party data substituted."
+    },
+    "google-US": {
+      "store": "google",
+      "country": "US",
+      "status": "unavailable",
+      "url": "https://play.google.com/store/apps/collection/topselling_free?gl=US&hl=en",
+      "requestedLimit": 25,
+      "note": "Current official chart could not be accessed or verified from this execution environment (web access disabled). This is a collection limitation, not evidence of a store outage. No previous ranks or third-party data substituted."
+    },
+    "apple-JP": {
+      "store": "apple",
+      "country": "JP",
+      "status": "unavailable",
+      "url": "https://apps.apple.com/jp/iphone/charts/36",
+      "requestedLimit": 25,
+      "note": "Current official chart could not be accessed or verified from this execution environment (web access disabled). This is a collection limitation, not evidence of a store outage. No previous ranks or third-party data substituted."
+    },
+    "google-JP": {
+      "store": "google",
+      "country": "JP",
+      "status": "unavailable",
+      "url": "https://play.google.com/store/apps/collection/topselling_free?gl=JP&hl=ja",
+      "requestedLimit": 25,
+      "note": "Current official chart could not be accessed or verified from this execution environment (web access disabled). This is a collection limitation, not evidence of a store outage. No previous ranks or third-party data substituted."
+    },
+    "apple-CN": {
+      "store": "apple",
+      "country": "CN",
+      "status": "unavailable",
+      "url": "https://apps.apple.com/cn/iphone/charts/36?chart=top-free",
+      "requestedLimit": 25,
+      "note": "Current official chart could not be accessed or verified from this execution environment (web access disabled). This is a collection limitation, not evidence of a store outage. No previous ranks or third-party data substituted."
+    },
+    "google-CN": {
+      "store": "google",
+      "country": "CN",
+      "status": "unavailable",
+      "url": "https://play.google.com/store/apps/collection/topselling_free?gl=CN&hl=zh-CN",
+      "requestedLimit": 25,
+      "note": "Current official chart could not be accessed or verified from this execution environment (web access disabled). This is a collection limitation, not evidence of a store outage. No previous ranks or third-party data substituted."
+    },
+    "apple-FR": {
+      "store": "apple",
+      "country": "FR",
+      "status": "unavailable",
+      "url": "https://apps.apple.com/fr/iphone/charts/36",
+      "requestedLimit": 25,
+      "note": "Current official chart could not be accessed or verified from this execution environment (web access disabled). This is a collection limitation, not evidence of a store outage. No previous ranks or third-party data substituted."
+    },
+    "google-FR": {
+      "store": "google",
+      "country": "FR",
+      "status": "unavailable",
+      "url": "https://play.google.com/store/apps/collection/topselling_free?gl=FR&hl=fr",
+      "requestedLimit": 25,
+      "note": "Current official chart could not be accessed or verified from this execution environment (web access disabled). This is a collection limitation, not evidence of a store outage. No previous ranks or third-party data substituted."
+    },
+    "apple-AU": {
+      "store": "apple",
+      "country": "AU",
+      "status": "unavailable",
+      "url": "https://apps.apple.com/au/iphone/charts/36",
+      "requestedLimit": 25,
+      "note": "Current official chart could not be accessed or verified from this execution environment (web access disabled). This is a collection limitation, not evidence of a store outage. No previous ranks or third-party data substituted."
+    },
+    "google-AU": {
+      "store": "google",
+      "country": "AU",
+      "status": "unavailable",
+      "url": "https://play.google.com/store/apps/collection/topselling_free?gl=AU&hl=en",
+      "requestedLimit": 25,
+      "note": "Current official chart could not be accessed or verified from this execution environment (web access disabled). This is a collection limitation, not evidence of a store outage. No previous ranks or third-party data substituted."
+    },
+    "apple-DE": {
+      "store": "apple",
+      "country": "DE",
+      "status": "unavailable",
+      "url": "https://apps.apple.com/de/iphone/charts/36",
+      "requestedLimit": 25,
+      "note": "Current official chart could not be accessed or verified from this execution environment (web access disabled). This is a collection limitation, not evidence of a store outage. No previous ranks or third-party data substituted."
+    },
+    "google-DE": {
+      "store": "google",
+      "country": "DE",
+      "status": "unavailable",
+      "url": "https://play.google.com/store/apps/collection/topselling_free?gl=DE&hl=de",
+      "requestedLimit": 25,
+      "note": "Current official chart could not be accessed or verified from this execution environment (web access disabled). This is a collection limitation, not evidence of a store outage. No previous ranks or third-party data substituted."
+    }
+  },
+  "records": [],
+  "categoryComposition": {
+    "apple-KR": {
+      "store": "apple",
+      "country": "KR",
+      "status": "unavailable",
+      "total": 0,
+      "categories": []
+    },
+    "google-KR": {
+      "store": "google",
+      "country": "KR",
+      "status": "unavailable",
+      "total": 0,
+      "categories": []
+    },
+    "apple-US": {
+      "store": "apple",
+      "country": "US",
+      "status": "unavailable",
+      "total": 0,
+      "categories": []
+    },
+    "google-US": {
+      "store": "google",
+      "country": "US",
+      "status": "unavailable",
+      "total": 0,
+      "categories": []
+    },
+    "apple-JP": {
+      "store": "apple",
+      "country": "JP",
+      "status": "unavailable",
+      "total": 0,
+      "categories": []
+    },
+    "google-JP": {
+      "store": "google",
+      "country": "JP",
+      "status": "unavailable",
+      "total": 0,
+      "categories": []
+    },
+    "apple-CN": {
+      "store": "apple",
+      "country": "CN",
+      "status": "unavailable",
+      "total": 0,
+      "categories": []
+    },
+    "google-CN": {
+      "store": "google",
+      "country": "CN",
+      "status": "unavailable",
+      "total": 0,
+      "categories": []
+    },
+    "apple-FR": {
+      "store": "apple",
+      "country": "FR",
+      "status": "unavailable",
+      "total": 0,
+      "categories": []
+    },
+    "google-FR": {
+      "store": "google",
+      "country": "FR",
+      "status": "unavailable",
+      "total": 0,
+      "categories": []
+    },
+    "apple-AU": {
+      "store": "apple",
+      "country": "AU",
+      "status": "unavailable",
+      "total": 0,
+      "categories": []
+    },
+    "google-AU": {
+      "store": "google",
+      "country": "AU",
+      "status": "unavailable",
+      "total": 0,
+      "categories": []
+    },
+    "apple-DE": {
+      "store": "apple",
+      "country": "DE",
+      "status": "unavailable",
+      "total": 0,
+      "categories": []
+    },
+    "google-DE": {
+      "store": "google",
+      "country": "DE",
+      "status": "unavailable",
+      "total": 0,
+      "categories": []
+    }
+  },
+  "comparisonNote": "No current chart verified. Weekly changes, new entries and reentries cannot be evaluated; missing observations must not be treated as rank drops or new entries."
+}
