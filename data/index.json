@@ -219,6 +219,36 @@
         "google": 7
       },
       "officialOnly": true
+    },
+    {
+      "date": "2026-12-07",
+      "file": "data/2026-12-07.json",
+      "label": "2026-12-07 official charts",
+      "coverage": {
+        "apple": 7,
+        "google": 0
+      },
+      "officialOnly": true
+    },
+    {
+      "date": "2026-12-14",
+      "file": "data/2026-12-14.json",
+      "label": "2026-12-14 official charts",
+      "coverage": {
+        "apple": 0,
+        "google": 0
+      },
+      "officialOnly": true
+    },
+    {
+      "date": "2026-12-15",
+      "file": "data/2026-12-15.json",
+      "label": "2026-12-15 official charts",
+      "coverage": {
+        "apple": 7,
+        "google": 7
+      },
+      "officialOnly": true
     }
   ]
 }
