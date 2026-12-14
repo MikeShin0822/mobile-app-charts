@@ -229,6 +229,16 @@
         "google": 0
       },
       "officialOnly": true
+    },
+    {
+      "date": "2026-12-14",
+      "file": "data/2026-12-14.json",
+      "label": "2026-12-14 official charts",
+      "coverage": {
+        "apple": 0,
+        "google": 0
+      },
+      "officialOnly": true
     }
   ]
 }
