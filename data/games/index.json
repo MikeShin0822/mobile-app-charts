@@ -88,6 +88,17 @@
       },
       "chartType": "games",
       "officialOnly": true
+    },
+    {
+      "date": "2026-12-21",
+      "file": "data/games/2026-12-21.json",
+      "label": "2026-12-21 official free game charts",
+      "coverage": {
+        "apple": 7,
+        "google": 7
+      },
+      "chartType": "games",
+      "officialOnly": true
     }
   ]
 }
